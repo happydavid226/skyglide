@@ -2,12 +2,13 @@ package com.dp.skyglide.auth.controller;
 
 import com.dp.skyglide.auth.dto.AuthResponse;
 import com.dp.skyglide.auth.dto.LoginRequest;
+import com.dp.skyglide.auth.dto.RegisterRequest;
 import com.dp.skyglide.auth.service.AuthService;
+import com.dp.skyglide.user.model.User;
+import jakarta.validation.Valid;
+import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 
-/**
- * Authentication endpoints.
- */
 @RestController
 @RequestMapping("/api/auth")
 public class AuthController {
@@ -18,11 +19,13 @@ public class AuthController {
         this.authService = authService;
     }
 
-    /**
-     * Login endpoint
-     */
     @PostMapping("/login")
-    public AuthResponse login(@RequestBody LoginRequest request) {
-        return authService.login(request);
+    public ResponseEntity<AuthResponse> login(@Valid @RequestBody LoginRequest request) {
+        return ResponseEntity.ok(authService.login(request));
+    }
+
+    @PostMapping("/register")
+    public ResponseEntity<User> register(@Valid @RequestBody RegisterRequest request) {
+        return ResponseEntity.ok(authService.register(request));
     }
 }
