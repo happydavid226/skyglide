@@ -4,9 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="ad7cdc68-eb99-488e-8b7e-962208edc198" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/dp/skyglide/security/CustomUserDetailsService.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/dp/skyglide/security/CustomUserDetailsService.java" afterDir="false" />
-    </list>
+    <list default="true" id="ad7cdc68-eb99-488e-8b7e-962208edc198" name="Changes" comment="" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -100,7 +98,8 @@
       <workItem from="1779940096367" duration="8628000" />
       <workItem from="1779983054998" duration="2932000" />
       <workItem from="1780029151104" duration="3041000" />
-      <workItem from="1780054222408" duration="1837000" />
+      <workItem from="1780054222408" duration="2587000" />
+      <workItem from="1780235813518" duration="127000" />
     </task>
     <servers />
   </component>
